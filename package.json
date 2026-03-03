@@ -1,11 +1,11 @@
 {
   "type": "module",
   "name": "turbo-verify",
-  "version": "0.0.1",
-  "description": "Use schema  to transform and verify javascript objects",
+  "version": "0.0.3",
+  "description": "Use schema to transform and verify javascript objects",
   "main": "index.js",
   "scripts": {
-    "test": "echo \"Error: no test specified\" && exit 1"
+    "test": "NODE_ENV=testing node --test"
   },
   "keywords": [
     "turbo",
@@ -21,5 +21,6 @@
   "dependencies": {
     "bcryptjs": "^3.0.3",
     "zxcvbn": "^4.4.2"
-  }
+  },
+  "devDependencies": {}
 }
